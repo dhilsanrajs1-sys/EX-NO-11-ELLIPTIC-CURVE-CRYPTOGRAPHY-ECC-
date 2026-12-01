@@ -3,10 +3,6 @@
 ## Aim:
 To Implement ELLIPTIC CURVE CRYPTOGRAPHY(ECC)
 
-## Name: DHILSANRAJ S
-## Date: 01-12-26
-## Reg.no: 212225230058
-
 ## ALGORITHM:
 
 1. Elliptic Curve Cryptography (ECC) is a public-key cryptography technique based on the algebraic structure of elliptic curves over finite fields.
